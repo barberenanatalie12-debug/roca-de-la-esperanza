@@ -271,7 +271,7 @@ export default function Eventos() {
     },
     {
       title: "Reunión de Oración",
-      when: "Una vez al mes. Fecha por confirmar.",
+      when: "Una vez al mes. Ultimo Viernes del mes.",
       description:
         "Un tiempo mensual dedicado a la oración y búsqueda de Dios.",
     },

@@ -1,10 +1,14 @@
 {
-  // Cloudflare Workers config for the static site (assets-only worker).
+  // Cloudflare Workers config for the static site.
+  // worker/index.js runs first to redirect http -> https, then serves ./dist.
   // Deploy with: npx wrangler deploy  (run from frontend/ after `npm run build`)
   "name": "iciar-roca-de-la-esperanza",
   "compatibility_date": "2026-08-22",
+  "main": "./worker/index.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "not_found_handling": "single-page-application"
   }
 }
